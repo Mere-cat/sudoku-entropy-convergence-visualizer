@@ -1,0 +1,5 @@
+{
+  "name": "Sudoku Entropy Convergence Visualizer",
+  "description": "An interactive Sudoku animator that demonstrates how an algorithm reduces 'entropy' (conflicts) to reach a solved state.",
+  "requestFramePermissions": []
+}
